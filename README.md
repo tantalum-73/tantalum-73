@@ -32,8 +32,6 @@ Hi there! 👋 I'm Rohan, a tech enthusiast, machine learning wizard 🧙‍♂�
 
 ## 🛠️ How to Reach Me
 - 💼 [LinkedIn](https://www.linkedin.com/in/rohanreddypathi/) (Let’s connect!)
-- 🐦 [X](https://x.com/RohanReddyP420) (Occasional Memes)
-- 📧 Email: [rohanathi2001@gmail.com](rohanathi2001@gmail.com)
 <!--
 **tantalum-73/tantalum-73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
